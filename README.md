@@ -48,10 +48,6 @@ Then invoke it in any session:
 
 or just say "frugal mode" / "save tokens".
 
-## Credit
-
-The tactics were filtered from Nick Saraev's "never one-shot your usage limits" material - kept only what applies natively to Claude Code, dropped the proprietary tooling.
-
 ## License
 
 MIT - see [LICENSE](LICENSE).
